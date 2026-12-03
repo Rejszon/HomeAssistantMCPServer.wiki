@@ -1,1 +1,0 @@
-W tym miejscu zostanie utworzone Wiki projektu. Jest to zarówno dokumentacja projektowa jak i zbiór stron związanych z tematami dookoła projektu, np. konfiguracja usługi Home Assistant jako kontener Docker.
